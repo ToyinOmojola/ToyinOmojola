@@ -1,11 +1,12 @@
 - 👋 Hi, my name is Dr Toyin Omojola
-- 🌱 I’m a researcher interested in catalysis
+- 🌱 I’m a researcher interested in catalysis and energy
 - 🕸️ I'm a graduate of the University of Birmingham, University of Bath, and the University of Cambridge
-- 👀 I work on improving the reaction efficiency of heterogeneous catalysis, and integrating multiscale dynamics into kinetics  
-- 🧑🏼‍🏫 I develop and teach courses within chemical reaction engineering and energy process engineering
+- 👀 I work on improving the reaction efficiency of heterogeneous catalysis, and integrating multiscale dynamics into kinetics
+- ⌨️ I developed a state-of-the-art dynamic hybrid multiscale model that resolves a catalyst particle and integrates the momentum balance for the surrounding fluid
+- 🧑🏼‍🏫 I teach the graduate courses - chemical reaction engineering and energy process engineering at Technische Universität Berlin, Germany
 
   
-- One preprint that focuses on the dynamic nature of active sites and identifies the active site density distribution as a molecular descriptor for reaction efficiency of MTO conversion (https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006145/v1)
+- New article in Catalysis Today: It identifies the active site density distribution as a molecular descriptor for reaction efficiency of MTO conversion (https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006145/v1)
 
 - ⌨️ omojola@cantab.net
 
