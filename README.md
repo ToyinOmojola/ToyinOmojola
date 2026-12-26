@@ -6,8 +6,6 @@
 - 🧑🏼‍🏫 I teach the graduate courses - chemical reaction engineering and energy process engineering at Technische Universität Berlin, Germany
 
   
-- New article in Catalysis Today: It identifies the active site density distribution as a molecular descriptor for reaction efficiency of MTO conversion (https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006145/v1)
-
 - ⌨️ omojola@cantab.net
 
 
