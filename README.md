@@ -2,7 +2,7 @@
 - 🌱 I’m a researcher interested in catalysis and energy
 - 🕸️ I'm a graduate of the University of Birmingham, University of Bath, and the University of Cambridge
 - 👀 I work on improving the reaction efficiency of heterogeneous catalysis, and integrating multiscale dynamics into kinetics
-- ⌨️ I developed a state-of-the-art dynamic hybrid multiscale model that resolves a catalyst particle and integrates the momentum balance for the surrounding fluid
+- ⌨️ I developed a state-of-the-art dynamic hybrid multiscale model that resolves a catalyst particle and integrates the Navier-Stokes equation for the surrounding fluid
 - 🧑🏼‍🏫 I teach the graduate courses - chemical reaction engineering and energy process engineering at Technische Universität Berlin, Germany
 
   
